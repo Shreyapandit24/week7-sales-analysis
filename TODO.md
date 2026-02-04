@@ -1,0 +1,37 @@
+- [ ] Create project directories (sales_analyzer, notebooks, data/raw, data/processed, data/reports, tests)
+- [ ] Create requirements.txt
+- [ ] Create sample sales_data.csv in data/raw/
+- [ ] Create sales_analyzer/__init__.py
+- [ ] Create data_loader.py
+- [ ] Create data_cleaner.py
+- [ ] Create analyzer.py
+- [ ] Create visualizer.py
+- [ ] Create reporter.py
+- [ ] Create main.py
+- [ ] Create exploration.ipynb
+- [ ] Create analysis.ipynb
+- [ ] Create README.md
+- [ ] Create .gitignore
+- [ ] Set up virtual environment
+- [ ] Install dependencies
+- [ ] Test the CLI
+=======
+# TODO List for Sales Data Analysis Project
+
+- [x] Create project directories (sales_analyzer, notebooks, data/raw, data/processed, data/reports, tests)
+- [x] Create requirements.txt
+- [x] Create sample sales_data.csv in data/raw/
+- [x] Create sales_analyzer/__init__.py
+- [x] Create data_loader.py
+- [x] Create data_cleaner.py
+- [x] Create analyzer.py
+- [x] Create visualizer.py
+- [x] Create reporter.py
+- [x] Create main.py
+- [x] Create exploration.ipynb
+- [x] Create analysis.ipynb
+- [x] Create README.md
+- [x] Create .gitignore
+- [x] Set up virtual environment
+- [x] Install dependencies
+- [x] Test the CLI

@@ -1,0 +1,51 @@
+order_id,customer_id,product_id,product_name,category,quantity,price,date,region
+1,101,201,Laptop,Electronics,1,1200.00,2024-01-15,North
+2,102,202,Mouse,Electronics,2,25.00,2024-01-16,South
+3,103,203,T-Shirt,Clothing,3,20.00,2024-01-17,East
+4,104,204,Book,Books,1,15.00,2024-01-18,West
+5,105,205,Garden Hose,Home & Garden,1,50.00,2024-01-19,North
+6,101,206,Headphones,Electronics,1,100.00,2024-02-01,North
+7,106,207,Shoes,Sports,1,80.00,2024-02-02,South
+8,107,208,Tablet,Electronics,1,300.00,2024-02-03,East
+9,108,209,Dress,Clothing,2,40.00,2024-02-04,West
+10,109,210,Novel,Books,1,12.00,2024-02-05,North
+11,110,211,Grill,Home & Garden,1,150.00,2024-02-06,South
+12,111,212,Smartphone,Electronics,1,800.00,2024-02-07,East
+13,112,213,Jacket,Clothing,1,60.00,2024-02-08,West
+14,113,214,Bicycle,Sports,1,200.00,2024-02-09,North
+15,114,215,Cookbook,Books,1,18.00,2024-02-10,South
+16,115,216,Lawn Mower,Home & Garden,1,250.00,2024-02-11,East
+17,116,217,Earbuds,Electronics,1,50.00,2024-02-12,West
+18,117,218,Pants,Clothing,2,30.00,2024-02-13,North
+19,118,219,Yoga Mat,Sports,1,25.00,2024-02-14,South
+20,119,220,Dictionary,Books,1,20.00,2024-02-15,East
+21,120,221,Patio Set,Home & Garden,1,400.00,2024-02-16,West
+22,121,222,Monitor,Electronics,1,150.00,2024-02-17,North
+23,122,223,Hat,Clothing,1,15.00,2024-02-18,South
+24,123,224,Tennis Racket,Sports,1,100.00,2024-02-19,East
+25,124,225,Biography,Books,1,25.00,2024-02-20,West
+26,125,226,BBQ Tools,Home & Garden,1,75.00,2024-02-21,North
+27,126,227,Keyboard,Electronics,1,80.00,2024-02-22,South
+28,127,228,Sweater,Clothing,1,45.00,2024-02-23,East
+29,128,229,Soccer Ball,Sports,1,30.00,2024-02-24,West
+30,129,230,Thriller,Books,1,14.00,2024-02-25,North
+31,130,231,Garden Gloves,Home & Garden,2,10.00,2024-02-26,South
+32,131,232,Printer,Electronics,1,120.00,2024-02-27,East
+33,132,233,Jeans,Clothing,1,50.00,2024-02-28,West
+34,133,234,Basketball,Sports,1,40.00,2024-02-29,North
+35,134,235,Poetry Book,Books,1,16.00,2024-03-01,South
+36,135,236,Outdoor Furniture,Home & Garden,1,300.00,2024-03-02,East
+37,136,237,Webcam,Electronics,1,60.00,2024-03-03,West
+38,137,238,Blouse,Clothing,1,25.00,2024-03-04,North
+39,138,239,Golf Clubs,Sports,1,150.00,2024-03-05,South
+40,139,240,History Book,Books,1,22.00,2024-03-06,East
+41,140,241,Planter,Home & Garden,1,35.00,2024-03-07,West
+42,141,242,Router,Electronics,1,90.00,2024-03-08,North
+43,142,243,Skirt,Clothing,1,30.00,2024-03-09,South
+44,143,244,Volleyball,Sports,1,35.00,2024-03-10,East
+45,144,245,Science Fiction,Books,1,18.00,2024-03-11,West
+46,145,246,Hose Reel,Home & Garden,1,45.00,2024-03-12,North
+47,146,247,Speakers,Electronics,1,70.00,2024-03-13,South
+48,147,248,Coat,Clothing,1,80.00,2024-03-14,East
+49,148,249,Tennis Shoes,Sports,1,60.00,2024-03-15,West
+50,149,250,Romance Novel,Books,1,12.00,2024-03-16,North
